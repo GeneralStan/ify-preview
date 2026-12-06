@@ -1,0 +1,1 @@
+import{t as e}from"./lazy-video.KvEXCqfu.js";e(),document.addEventListener(`astro:page-load`,()=>e());
